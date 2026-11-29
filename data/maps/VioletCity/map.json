@@ -19,6 +19,16 @@
       "map": "MAP_JOHTO_ROUTE32",
       "direction": "down",
       "offset": -1
+    },
+    {
+      "map": "MAP_VIOLET_CITY_WEST_EDGE",
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_VIOLET_CITY_EAST_EDGE",
+      "offset": 0,
+      "direction": "right"
     }
   ],
   "object_events": [],

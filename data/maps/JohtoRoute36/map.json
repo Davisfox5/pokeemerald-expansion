@@ -14,7 +14,13 @@
   "show_map_name": true,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "build_target": "emerald",
-  "connections": null,
+  "connections": [
+    {
+      "map": "MAP_JOHTO_ROUTE36_EAST_EDGE",
+      "offset": 0,
+      "direction": "right"
+    }
+  ],
   "object_events": [],
   "warp_events": [
     {

@@ -19,6 +19,11 @@
       "map": "MAP_CHERRYGROVE_ROUTE30_APPROACH",
       "direction": "down",
       "offset": 27
+    },
+    {
+      "map": "MAP_JOHTO_ROUTE31_WEST_EDGE",
+      "offset": 0,
+      "direction": "left"
     }
   ],
   "object_events": [

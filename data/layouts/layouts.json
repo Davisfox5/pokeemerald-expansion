@@ -9737,6 +9737,54 @@
       "border_filepath": "data/layouts/SinnohPokemonCenter2F/border.bin",
       "blockdata_filepath": "data/layouts/SinnohPokemonCenter2F/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_JOHTO_ROUTE36_EAST_EDGE",
+      "name": "JohtoRoute36EastEdge_Layout",
+      "width": 8,
+      "height": 32,
+      "primary_tileset": "gTileset_JohtoRoute36Primary",
+      "secondary_tileset": "gTileset_JohtoRoute36",
+      "border_filepath": "data/layouts/JohtoRoute36EastEdge/border.bin",
+      "blockdata_filepath": "data/layouts/JohtoRoute36EastEdge/map.bin",
+      "layout_version": "emerald",
+      "build_target": "emerald"
+    },
+    {
+      "id": "LAYOUT_JOHTO_ROUTE31_WEST_EDGE",
+      "name": "JohtoRoute31WestEdge_Layout",
+      "width": 8,
+      "height": 32,
+      "primary_tileset": "gTileset_CherrygroveRoute31Primary",
+      "secondary_tileset": "gTileset_Route31Hgss",
+      "border_filepath": "data/layouts/JohtoRoute31WestEdge/border.bin",
+      "blockdata_filepath": "data/layouts/JohtoRoute31WestEdge/map.bin",
+      "layout_version": "emerald",
+      "build_target": "emerald"
+    },
+    {
+      "id": "LAYOUT_VIOLET_CITY_WEST_EDGE",
+      "name": "VioletCityWestEdge_Layout",
+      "width": 8,
+      "height": 72,
+      "primary_tileset": "gTileset_VioletCityPrimary",
+      "secondary_tileset": "gTileset_VioletCity",
+      "border_filepath": "data/layouts/VioletCityWestEdge/border.bin",
+      "blockdata_filepath": "data/layouts/VioletCityWestEdge/map.bin",
+      "layout_version": "emerald",
+      "build_target": "emerald"
+    },
+    {
+      "id": "LAYOUT_VIOLET_CITY_EAST_EDGE",
+      "name": "VioletCityEastEdge_Layout",
+      "width": 8,
+      "height": 72,
+      "primary_tileset": "gTileset_VioletCityPrimary",
+      "secondary_tileset": "gTileset_VioletCity",
+      "border_filepath": "data/layouts/VioletCityEastEdge/border.bin",
+      "blockdata_filepath": "data/layouts/VioletCityEastEdge/map.bin",
+      "layout_version": "emerald",
+      "build_target": "emerald"
     }
   ]
 }

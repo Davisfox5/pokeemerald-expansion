@@ -1245,6 +1245,10 @@
     "JohtoRoute32",
     "Route32PokemonCenter",
     "Route32CenterUpstairs",
-    "VioletHouse6"
+    "VioletHouse6",
+    "JohtoRoute36EastEdge",
+    "JohtoRoute31WestEdge",
+    "VioletCityWestEdge",
+    "VioletCityEastEdge"
   ]
 }
