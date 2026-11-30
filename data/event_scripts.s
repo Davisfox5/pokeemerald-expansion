@@ -40,6 +40,7 @@
 #include "constants/item.h"
 #include "constants/items.h"
 #include "constants/heal_locations.h"
+#include "constants/hidden_grotto.h"
 #include "constants/layouts.h"
 #include "constants/lilycove_lady.h"
 #include "constants/map_scripts.h"
@@ -1737,6 +1738,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/dexnav.inc"
 	.include "data/scripts/battle_frontier.inc"
 	.include "data/scripts/apricorn_tree.inc"
+	.include "data/scripts/hidden_grotto.inc"
 	.include "data/scripts/wild_encounter.inc"
 
 .include "data/maps/MapProofHoenn/scripts.inc"
@@ -1808,6 +1810,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 .include "data/maps/NewBarkTown/scripts.inc"
 
 .include "data/maps/JohtoRoute31/scripts.inc"
+.include "data/maps/JohtoRoute31WestEdge/scripts.inc"
 
 .include "data/maps/VioletCityEntrance/scripts.inc"
 
@@ -1834,3 +1837,163 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 .include "data/maps/CherrygroveRegionalPreview29/scripts.inc"
 
 .include "data/maps/CherrygroveRegionalPreview30/scripts.inc"
+
+.include "data/maps/VioletCity/scripts.inc"
+.include "data/maps/VioletCityEastEdge/scripts.inc"
+.include "data/maps/VioletCityWestEdge/scripts.inc"
+
+.include "data/maps/JohtoRoute36/scripts.inc"
+.include "data/maps/JohtoRoute36EastEdge/scripts.inc"
+
+.include "data/maps/VioletWestGate/scripts.inc"
+
+.include "data/maps/SproutTower1F/scripts.inc"
+.include "data/maps/SproutTower3F/scripts.inc"
+.include "data/maps/SproutTower2F/scripts.inc"
+
+.include "data/maps/VioletUniversity/scripts.inc"
+
+.include "data/maps/VioletLectureHall/scripts.inc"
+
+.include "data/maps/VioletMart/scripts.inc"
+
+.include "data/maps/VioletPokemonCenter/scripts.inc"
+
+.include "data/maps/VioletCenterUpstairs/scripts.inc"
+
+.include "data/maps/VioletHouse1/scripts.inc"
+
+.include "data/maps/VioletHouse2/scripts.inc"
+
+.include "data/maps/VioletHouse3/scripts.inc"
+
+.include "data/maps/VioletHouse4/scripts.inc"
+
+.include "data/maps/VioletHouse5/scripts.inc"
+
+.include "data/maps/VioletHouse6/scripts.inc"
+
+.include "data/maps/JohtoRoute32/scripts.inc"
+
+.include "data/maps/Route32PokemonCenter/scripts.inc"
+
+.include "data/maps/Route32CenterUpstairs/scripts.inc"
+
+.include "data/maps/UnionCaveRoute32Entrance/scripts.inc"
+
+.include "data/maps/UnionCaveB1F/scripts.inc"
+
+.include "data/maps/UnionCaveB2F/scripts.inc"
+
+.include "data/maps/JohtoRoute33/scripts.inc"
+
+.include "data/maps/JohtoAzaleaTown/scripts.inc"
+
+.include "data/maps/JohtoEcruteakCity/scripts.inc"
+
+.include "data/maps/JohtoEcruteakTempleDistrict/scripts.inc"
+
+.include "data/maps/JohtoRoute38/scripts.inc"
+
+.include "data/maps/JohtoRoute39/scripts.inc"
+.include "data/maps/GoldenrodCity01/scripts.inc"
+
+.include "data/maps/GoldenrodCity02/scripts.inc"
+
+.include "data/maps/GoldenrodCity03/scripts.inc"
+
+.include "data/maps/GoldenrodCity04/scripts.inc"
+
+.include "data/maps/GoldenrodCity05/scripts.inc"
+
+.include "data/maps/GoldenrodCity06/scripts.inc"
+
+.include "data/maps/GoldenrodCity07/scripts.inc"
+
+.include "data/maps/GoldenrodCity08/scripts.inc"
+
+.include "data/maps/GoldenrodCity09/scripts.inc"
+
+.include "data/maps/GoldenrodCity10/scripts.inc"
+
+.include "data/maps/GoldenrodCity11/scripts.inc"
+
+.include "data/maps/GoldenrodCity12/scripts.inc"
+.include "data/maps/SlowpokeWell_Entrance/scripts.inc"
+
+.include "data/maps/SlowpokeWell_B1F/scripts.inc"
+
+.include "data/maps/SlowpokeWell_B2F/scripts.inc"
+.include "data/maps/BlackthornCity/scripts.inc"
+
+.include "data/maps/BlackthornPokemonCenter/scripts.inc"
+
+.include "data/maps/BlackthornCenterUpstairs/scripts.inc"
+
+.include "data/maps/BlackthornMart/scripts.inc"
+
+.include "data/maps/Route45/scripts.inc"
+
+.include "data/maps/Route46/scripts.inc"
+
+.include "data/maps/DarkCaveRoute45Side/scripts.inc"
+
+.include "data/maps/DarkCaveRoute31Side/scripts.inc"
+
+.include "data/maps/DarkCaveGrotto/scripts.inc"
+
+.include "data/maps/DarkCaveUnderwater/scripts.inc"
+.include "data/maps/MahoganyTown/scripts.inc"
+
+.include "data/maps/MahoganyPokemonCenter/scripts.inc"
+
+.include "data/maps/MahoganyCenterUpstairs/scripts.inc"
+
+.include "data/maps/Route43/scripts.inc"
+
+.include "data/maps/Route43Gatehouse/scripts.inc"
+
+.include "data/maps/Route43MahoganyGatehouse/scripts.inc"
+
+.include "data/maps/LakeOfRage/scripts.inc"
+
+.include "data/maps/Route44/scripts.inc"
+
+.include "data/maps/Route42/scripts.inc"
+
+.include "data/maps/IcePath_1F/scripts.inc"
+
+.include "data/maps/IcePath_B1F/scripts.inc"
+
+.include "data/maps/IcePath_B2F/scripts.inc"
+
+.include "data/maps/IcePath_B3F/scripts.inc"
+
+.include "data/maps/MtMortar_1F_Entrance/scripts.inc"
+
+.include "data/maps/MtMortar_1F_Back/scripts.inc"
+
+.include "data/maps/MtMortar_2F/scripts.inc"
+
+.include "data/maps/MtMortar_B1F/scripts.inc"
+
+.include "data/maps/DragonsDen_Entrance/scripts.inc"
+
+.include "data/maps/DragonsDen/scripts.inc"
+.include "data/maps/CianwoodCity/scripts.inc"
+
+.include "data/maps/CianwoodPokemonCenter/scripts.inc"
+
+.include "data/maps/CianwoodCenterUpstairs/scripts.inc"
+
+.include "data/maps/OlivineCity/scripts.inc"
+
+.include "data/maps/OlivinePokemonCenter/scripts.inc"
+
+.include "data/maps/OlivineCenterUpstairs/scripts.inc"
+
+.include "data/maps/OlivineMart/scripts.inc"
+.include "data/maps/HiddenGrotto/scripts.inc"
+.include "data/maps/HiddenGrottoBlossom/scripts.inc"
+.include "data/maps/HiddenGrottoWinding/scripts.inc"
+.include "data/maps/HiddenGrottoTestWoods/scripts.inc"
