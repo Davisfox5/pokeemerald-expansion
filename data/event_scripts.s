@@ -1808,6 +1808,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 .include "data/maps/NewBarkTown/scripts.inc"
 
 .include "data/maps/JohtoRoute31/scripts.inc"
+.include "data/maps/JohtoRoute31WestEdge/scripts.inc"
 
 .include "data/maps/VioletCityEntrance/scripts.inc"
 
@@ -1834,3 +1835,44 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 .include "data/maps/CherrygroveRegionalPreview29/scripts.inc"
 
 .include "data/maps/CherrygroveRegionalPreview30/scripts.inc"
+
+.include "data/maps/VioletCity/scripts.inc"
+.include "data/maps/VioletCityEastEdge/scripts.inc"
+.include "data/maps/VioletCityWestEdge/scripts.inc"
+
+.include "data/maps/JohtoRoute36/scripts.inc"
+.include "data/maps/JohtoRoute36EastEdge/scripts.inc"
+
+.include "data/maps/VioletWestGate/scripts.inc"
+
+.include "data/maps/SproutTower1F/scripts.inc"
+.include "data/maps/SproutTower3F/scripts.inc"
+.include "data/maps/SproutTower2F/scripts.inc"
+
+.include "data/maps/VioletUniversity/scripts.inc"
+
+.include "data/maps/VioletLectureHall/scripts.inc"
+
+.include "data/maps/VioletMart/scripts.inc"
+
+.include "data/maps/VioletPokemonCenter/scripts.inc"
+
+.include "data/maps/VioletCenterUpstairs/scripts.inc"
+
+.include "data/maps/VioletHouse1/scripts.inc"
+
+.include "data/maps/VioletHouse2/scripts.inc"
+
+.include "data/maps/VioletHouse3/scripts.inc"
+
+.include "data/maps/VioletHouse4/scripts.inc"
+
+.include "data/maps/VioletHouse5/scripts.inc"
+
+.include "data/maps/VioletHouse6/scripts.inc"
+
+.include "data/maps/JohtoRoute32/scripts.inc"
+
+.include "data/maps/Route32PokemonCenter/scripts.inc"
+
+.include "data/maps/Route32CenterUpstairs/scripts.inc"
