@@ -95,6 +95,13 @@
       "elevation": 0,
       "dest_map": "MAP_ROUTE32_POKEMON_CENTER",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 19,
+      "y": 148,
+      "elevation": 0,
+      "dest_map": "MAP_UNION_CAVE_ROUTE32_ENTRANCE",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
