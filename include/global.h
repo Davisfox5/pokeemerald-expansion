@@ -16,6 +16,7 @@
 #include "constants/species.h"
 #include "constants/pokedex.h"
 #include "constants/apricorn_tree.h"
+#include "constants/hidden_grotto.h"
 #include "constants/berry.h"
 #include "constants/maps.h"
 #include "constants/mass_outbreak.h"
@@ -254,6 +255,8 @@ struct NPCFollower
 #include "constants/items.h"
 #define ITEM_FLAGS_COUNT ((ITEMS_COUNT / 8) + ((ITEMS_COUNT % 8) ? 1 : 0))
 
+#include "apoc_pokegear_state.h"
+
 struct SaveBlock3
 {
 #if OW_USE_FAKE_RTC
@@ -272,6 +275,9 @@ struct SaveBlock3
 #if APRICORN_TREE_COUNT > 0
     u8 apricornTrees[NUM_APRICORN_TREE_BYTES];
 #endif
+    struct ApocGearState apocGear; // Apocrypha Pokegear: contacts, notes, call history
+    u8 hiddenGrottoes[HIDDEN_GROTTO_CAPACITY]; // see constants/hidden_grotto.h
+    u8 hiddenGrottoSteps;
 }; /* max size 1624 bytes */
 
 extern struct SaveBlock3 *gSaveBlock3Ptr;

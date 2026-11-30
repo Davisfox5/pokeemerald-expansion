@@ -421,6 +421,9 @@ const u16 gMetatileAttributes_CherrygrovePrimary[] = INCBIN_U16("data/tilesets/p
 const u16 gMetatiles_Cherrygrove[] = INCBIN_U16("data/tilesets/secondary/cherrygrove/metatiles.bin");
 const u16 gMetatileAttributes_Cherrygrove[] = INCBIN_U16("data/tilesets/secondary/cherrygrove/metatile_attributes.bin");
 
+const u16 gMetatiles_HiddenGrotto[] = INCBIN_U16("data/tilesets/secondary/hidden_grotto/metatiles.bin");
+const u16 gMetatileAttributes_HiddenGrotto[] = INCBIN_U16("data/tilesets/secondary/hidden_grotto/metatile_attributes.bin");
+
 const u16 gMetatiles_SandgemPrimary[] = INCBIN_U16("data/tilesets/primary/sandgem/metatiles.bin");
 const u16 gMetatileAttributes_SandgemPrimary[] = INCBIN_U16("data/tilesets/primary/sandgem/metatile_attributes.bin");
 
@@ -515,3 +518,260 @@ const u16 gMetatiles_JohtoGatePrimary[] = INCBIN_U16("data/tilesets/primary/joht
 const u16 gMetatileAttributes_JohtoGatePrimary[] = INCBIN_U16("data/tilesets/primary/johto_gate/metatile_attributes.bin");
 const u16 gMetatiles_JohtoGate[] = INCBIN_U16("data/tilesets/secondary/johto_gate/metatiles.bin");
 const u16 gMetatileAttributes_JohtoGate[] = INCBIN_U16("data/tilesets/secondary/johto_gate/metatile_attributes.bin");
+const u16 gMetatiles_Route29Hgss[] = INCBIN_U16("data/tilesets/secondary/route29_hgss/metatiles.bin");
+const u16 gMetatileAttributes_Route29Hgss[] = INCBIN_U16("data/tilesets/secondary/route29_hgss/metatile_attributes.bin");
+
+
+
+
+
+// Route32 HGSS reconstruction
+const u16 gMetatiles_Route32[] = INCBIN_U16("data/tilesets/secondary/route32/metatiles.bin");
+const u16 gMetatileAttributes_Route32[] = INCBIN_U16("data/tilesets/secondary/route32/metatile_attributes.bin");
+
+// Route32 reviewed-grid local primary
+
+// Union Cave 1F Primary
+const u16 gMetatiles_UnionCavePrimary[] = INCBIN_U16("data/tilesets/primary/union_cave/metatiles.bin");
+const u16 gMetatileAttributes_UnionCavePrimary[] = INCBIN_U16("data/tilesets/primary/union_cave/metatile_attributes.bin");
+
+// Union Cave 1F Secondary
+const u16 gMetatiles_UnionCaveSecondary[] = INCBIN_U16("data/tilesets/secondary/union_cave/metatiles.bin");
+const u16 gMetatileAttributes_UnionCaveSecondary[] = INCBIN_U16("data/tilesets/secondary/union_cave/metatile_attributes.bin");
+
+// Union Cave b1f Primary
+const u16 gMetatiles_UnionCaveB1FPrimary[] = INCBIN_U16("data/tilesets/primary/union_cave_b1f/metatiles.bin");
+const u16 gMetatileAttributes_UnionCaveB1FPrimary[] = INCBIN_U16("data/tilesets/primary/union_cave_b1f/metatile_attributes.bin");
+
+// Union Cave b1f Secondary
+const u16 gMetatiles_UnionCaveB1FSecondary[] = INCBIN_U16("data/tilesets/secondary/union_cave_b1f/metatiles.bin");
+const u16 gMetatileAttributes_UnionCaveB1FSecondary[] = INCBIN_U16("data/tilesets/secondary/union_cave_b1f/metatile_attributes.bin");
+
+// Union Cave b2f Primary
+const u16 gMetatiles_UnionCaveB2FPrimary[] = INCBIN_U16("data/tilesets/primary/union_cave_b2f/metatiles.bin");
+const u16 gMetatileAttributes_UnionCaveB2FPrimary[] = INCBIN_U16("data/tilesets/primary/union_cave_b2f/metatile_attributes.bin");
+
+// Union Cave b2f Secondary
+const u16 gMetatiles_UnionCaveB2FSecondary[] = INCBIN_U16("data/tilesets/secondary/union_cave_b2f/metatiles.bin");
+const u16 gMetatileAttributes_UnionCaveB2FSecondary[] = INCBIN_U16("data/tilesets/secondary/union_cave_b2f/metatile_attributes.bin");
+
+// Route33 HGSS native area
+const u16 gMetatiles_Route33Primary[] = INCBIN_U16("data/tilesets/primary/route33/metatiles.bin");
+const u16 gMetatileAttributes_Route33Primary[] = INCBIN_U16("data/tilesets/primary/route33/metatile_attributes.bin");
+
+// Route33 HGSS native area
+const u16 gMetatiles_Route33[] = INCBIN_U16("data/tilesets/secondary/route33/metatiles.bin");
+const u16 gMetatileAttributes_Route33[] = INCBIN_U16("data/tilesets/secondary/route33/metatile_attributes.bin");
+
+// Azalea native exterior
+const u16 gMetatiles_AzaleaPrimary[] = INCBIN_U16("data/tilesets/primary/azalea/metatiles.bin");
+const u16 gMetatileAttributes_AzaleaPrimary[] = INCBIN_U16("data/tilesets/primary/azalea/metatile_attributes.bin");
+
+// Azalea native exterior
+const u16 gMetatiles_Azalea[] = INCBIN_U16("data/tilesets/secondary/azalea/metatiles.bin");
+const u16 gMetatileAttributes_Azalea[] = INCBIN_U16("data/tilesets/secondary/azalea/metatile_attributes.bin");
+
+// Ecruteak native exterior
+const u16 gMetatiles_EcruteakCityPrimary[] = INCBIN_U16("data/tilesets/primary/ecruteak_city/metatiles.bin");
+const u16 gMetatileAttributes_EcruteakCityPrimary[] = INCBIN_U16("data/tilesets/primary/ecruteak_city/metatile_attributes.bin");
+
+// Ecruteak native exterior
+const u16 gMetatiles_EcruteakCity[] = INCBIN_U16("data/tilesets/secondary/ecruteak_city/metatiles.bin");
+const u16 gMetatileAttributes_EcruteakCity[] = INCBIN_U16("data/tilesets/secondary/ecruteak_city/metatile_attributes.bin");
+
+// Ecruteak native exterior
+const u16 gMetatiles_EcruteakTemplePrimary[] = INCBIN_U16("data/tilesets/primary/ecruteak_temple/metatiles.bin");
+const u16 gMetatileAttributes_EcruteakTemplePrimary[] = INCBIN_U16("data/tilesets/primary/ecruteak_temple/metatile_attributes.bin");
+
+// Ecruteak native exterior
+const u16 gMetatiles_EcruteakTemple[] = INCBIN_U16("data/tilesets/secondary/ecruteak_temple/metatiles.bin");
+const u16 gMetatileAttributes_EcruteakTemple[] = INCBIN_U16("data/tilesets/secondary/ecruteak_temple/metatile_attributes.bin");
+const u16 gMetatiles_Routes3839CompletePrimary[] = INCBIN_U16("data/tilesets/primary/routes3839_complete/metatiles.bin");
+const u16 gMetatileAttributes_Routes3839CompletePrimary[] = INCBIN_U16("data/tilesets/primary/routes3839_complete/metatile_attributes.bin");
+const u16 gMetatiles_Routes3839Complete[] = INCBIN_U16("data/tilesets/secondary/routes3839_complete/metatiles.bin");
+const u16 gMetatileAttributes_Routes3839Complete[] = INCBIN_U16("data/tilesets/secondary/routes3839_complete/metatile_attributes.bin");
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity01Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity01/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity01Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity01/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity01[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity01/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity01[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity01/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity02Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity02/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity02Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity02/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity02[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity02/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity02[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity02/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity03Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity03/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity03Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity03/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity03[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity03/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity03[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity03/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity04Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity04/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity04Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity04/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity04[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity04/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity04[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity04/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity05Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity05/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity05Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity05/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity05[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity05/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity05[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity05/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity06Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity06/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity06Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity06/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity06[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity06/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity06[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity06/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity07Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity07/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity07Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity07/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity07[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity07/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity07[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity07/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity08Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity08/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity08Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity08/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity08[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity08/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity08[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity08/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity09Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity09/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity09Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity09/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity09[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity09/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity09[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity09/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity10Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity10/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity10Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity10/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity10[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity10/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity10[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity10/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity11Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity11/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity11Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity11/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity11[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity11/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity11[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity11/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity12Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity12/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity12Primary[] = INCBIN_U16("data/tilesets/primary/goldenrodcity12/metatile_attributes.bin");
+
+// Goldenrod native exterior
+const u16 gMetatiles_GoldenrodCity12[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity12/metatiles.bin");
+const u16 gMetatileAttributes_GoldenrodCity12[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity12/metatile_attributes.bin");
+// Slowpoke Well (primary)
+const u16 gMetatiles_SlowpokeWellPrimary[] = INCBIN_U16("data/tilesets/primary/slowpoke_well/metatiles.bin");
+const u16 gMetatileAttributes_SlowpokeWellPrimary[] = INCBIN_U16("data/tilesets/primary/slowpoke_well/metatile_attributes.bin");
+
+// Slowpoke Well (secondary)
+const u16 gMetatiles_SlowpokeWell[] = INCBIN_U16("data/tilesets/secondary/slowpoke_well/metatiles.bin");
+const u16 gMetatileAttributes_SlowpokeWell[] = INCBIN_U16("data/tilesets/secondary/slowpoke_well/metatile_attributes.bin");
+
+// Blackthorn City
+const u16 gMetatiles_BlackthornCity[] = INCBIN_U16("data/tilesets/secondary/blackthorn_city/metatiles.bin");
+const u16 gMetatileAttributes_BlackthornCity[] = INCBIN_U16("data/tilesets/secondary/blackthorn_city/metatile_attributes.bin");
+
+// Route 45 (secondary)
+const u16 gMetatiles_Route45[] = INCBIN_U16("data/tilesets/secondary/route_45/metatiles.bin");
+const u16 gMetatileAttributes_Route45[] = INCBIN_U16("data/tilesets/secondary/route_45/metatile_attributes.bin");
+
+// Route 46 (secondary)
+const u16 gMetatiles_Route46[] = INCBIN_U16("data/tilesets/secondary/route_46/metatiles.bin");
+const u16 gMetatileAttributes_Route46[] = INCBIN_U16("data/tilesets/secondary/route_46/metatile_attributes.bin");
+
+// Dark Cave (primary)
+const u16 gMetatiles_DarkCavePrimary[] = INCBIN_U16("data/tilesets/primary/dark_cave/metatiles.bin");
+const u16 gMetatileAttributes_DarkCavePrimary[] = INCBIN_U16("data/tilesets/primary/dark_cave/metatile_attributes.bin");
+
+// Dark Cave (secondary)
+const u16 gMetatiles_DarkCave[] = INCBIN_U16("data/tilesets/secondary/dark_cave/metatiles.bin");
+const u16 gMetatileAttributes_DarkCave[] = INCBIN_U16("data/tilesets/secondary/dark_cave/metatile_attributes.bin");
+
+// Mahogany Town (primary)
+const u16 gMetatiles_MahoganyPrimary[] = INCBIN_U16("data/tilesets/primary/mahogany/metatiles.bin");
+const u16 gMetatileAttributes_MahoganyPrimary[] = INCBIN_U16("data/tilesets/primary/mahogany/metatile_attributes.bin");
+
+// Mahogany Town (secondary)
+const u16 gMetatiles_MahoganyTown[] = INCBIN_U16("data/tilesets/secondary/mahogany_town/metatiles.bin");
+const u16 gMetatileAttributes_MahoganyTown[] = INCBIN_U16("data/tilesets/secondary/mahogany_town/metatile_attributes.bin");
+
+// Route 43 (primary)
+const u16 gMetatiles_Route43Primary[] = INCBIN_U16("data/tilesets/primary/route43/metatiles.bin");
+const u16 gMetatileAttributes_Route43Primary[] = INCBIN_U16("data/tilesets/primary/route43/metatile_attributes.bin");
+
+// Route 43 (secondary)
+const u16 gMetatiles_Route43[] = INCBIN_U16("data/tilesets/secondary/route_43/metatiles.bin");
+const u16 gMetatileAttributes_Route43[] = INCBIN_U16("data/tilesets/secondary/route_43/metatile_attributes.bin");
+
+// Lake of Rage (secondary)
+const u16 gMetatiles_LakeOfRage[] = INCBIN_U16("data/tilesets/secondary/lake_of_rage/metatiles.bin");
+const u16 gMetatileAttributes_LakeOfRage[] = INCBIN_U16("data/tilesets/secondary/lake_of_rage/metatile_attributes.bin");
+
+// Route 44 (secondary)
+const u16 gMetatiles_Route44[] = INCBIN_U16("data/tilesets/secondary/route_44/metatiles.bin");
+const u16 gMetatileAttributes_Route44[] = INCBIN_U16("data/tilesets/secondary/route_44/metatile_attributes.bin");
+
+// Route 42 (secondary)
+const u16 gMetatiles_Route42[] = INCBIN_U16("data/tilesets/secondary/route_42/metatiles.bin");
+const u16 gMetatileAttributes_Route42[] = INCBIN_U16("data/tilesets/secondary/route_42/metatile_attributes.bin");
+
+// Ice Path (primary)
+const u16 gMetatiles_IcePathPrimary[] = INCBIN_U16("data/tilesets/primary/ice_path/metatiles.bin");
+const u16 gMetatileAttributes_IcePathPrimary[] = INCBIN_U16("data/tilesets/primary/ice_path/metatile_attributes.bin");
+
+// Ice Path (secondary)
+const u16 gMetatiles_IcePath[] = INCBIN_U16("data/tilesets/secondary/ice_path/metatiles.bin");
+const u16 gMetatileAttributes_IcePath[] = INCBIN_U16("data/tilesets/secondary/ice_path/metatile_attributes.bin");
+
+// Mt. Mortar (primary)
+const u16 gMetatiles_MtMortarPrimary[] = INCBIN_U16("data/tilesets/primary/mt_mortar/metatiles.bin");
+const u16 gMetatileAttributes_MtMortarPrimary[] = INCBIN_U16("data/tilesets/primary/mt_mortar/metatile_attributes.bin");
+
+// Mt. Mortar (secondary)
+const u16 gMetatiles_MtMortar[] = INCBIN_U16("data/tilesets/secondary/mt_mortar/metatiles.bin");
+const u16 gMetatileAttributes_MtMortar[] = INCBIN_U16("data/tilesets/secondary/mt_mortar/metatile_attributes.bin");
+
+// Dragon's Den (primary)
+const u16 gMetatiles_DragonsDenPrimary[] = INCBIN_U16("data/tilesets/primary/dragons_den/metatiles.bin");
+const u16 gMetatileAttributes_DragonsDenPrimary[] = INCBIN_U16("data/tilesets/primary/dragons_den/metatile_attributes.bin");
+
+// Dragon's Den (secondary)
+const u16 gMetatiles_DragonsDen[] = INCBIN_U16("data/tilesets/secondary/dragons_den/metatiles.bin");
+const u16 gMetatileAttributes_DragonsDen[] = INCBIN_U16("data/tilesets/secondary/dragons_den/metatile_attributes.bin");
+// Cianwood City
+const u16 gMetatiles_CianwoodCity[] = INCBIN_U16("data/tilesets/secondary/cianwood_city/metatiles.bin");
+const u16 gMetatileAttributes_CianwoodCity[] = INCBIN_U16("data/tilesets/secondary/cianwood_city/metatile_attributes.bin");
+
+// Olivine City
+const u16 gMetatiles_OlivinePrimary[] = INCBIN_U16("data/tilesets/primary/olivine/metatiles.bin");
+const u16 gMetatileAttributes_OlivinePrimary[] = INCBIN_U16("data/tilesets/primary/olivine/metatile_attributes.bin");
+
+// Olivine City
+const u16 gMetatiles_OlivineCity[] = INCBIN_U16("data/tilesets/secondary/olivine_city/metatiles.bin");
+const u16 gMetatileAttributes_OlivineCity[] = INCBIN_U16("data/tilesets/secondary/olivine_city/metatile_attributes.bin");
