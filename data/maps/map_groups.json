@@ -1249,6 +1249,15 @@
     "JohtoRoute36EastEdge",
     "JohtoRoute31WestEdge",
     "VioletCityWestEdge",
-    "VioletCityEastEdge"
+    "VioletCityEastEdge",
+    "UnionCaveRoute32Entrance",
+    "UnionCaveB1F",
+    "UnionCaveB2F",
+    "JohtoRoute33",
+    "JohtoAzaleaTown",
+    "JohtoEcruteakCity",
+    "JohtoEcruteakTempleDistrict",
+    "JohtoRoute38",
+    "JohtoRoute39"
   ]
 }
