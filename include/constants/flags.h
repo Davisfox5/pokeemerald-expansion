@@ -2472,4 +2472,5 @@
 #define FLAG_APOC_POKEGEAR          FLAG_UNUSED_0x020
 #define FLAG_APOC_DEXNAV_SEARCHING  FLAG_UNUSED_0x021
 
+#define FLAG_ITEM_APOC_ROUTE29_POTION FLAG_UNUSED_0x264 // Route 29 Potion: HGSS item ball (obj_R29_monstarball); the same flag as the former hidden Potion
 #endif // GUARD_CONSTANTS_FLAGS_H

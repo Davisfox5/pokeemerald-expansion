@@ -3299,6 +3299,7 @@ INCGFX_U16("data/tilesets/secondary/violet_entrance/palettes/15.pal", ".gbapal")
 };
 // End Claude routes
 
+<<<<<<< HEAD
 const u32 gTilesetTiles_Route30Hgss[] = INCGFX_U32("data/tilesets/secondary/route30_hgss/tiles.png", ".4bpp.fastSmol");
 const u16 gTilesetPalettes_Route30Hgss[][16] = {
 INCGFX_U16("data/tilesets/secondary/route30_hgss/palettes/00.pal", ".gbapal"),
@@ -3974,4 +3975,24 @@ INCGFX_U16("data/tilesets/secondary/johto_gate/palettes/12.pal", ".gbapal"),
 INCGFX_U16("data/tilesets/secondary/johto_gate/palettes/13.pal", ".gbapal"),
 INCGFX_U16("data/tilesets/secondary/johto_gate/palettes/14.pal", ".gbapal"),
 INCGFX_U16("data/tilesets/secondary/johto_gate/palettes/15.pal", ".gbapal"),
+=======
+const u32 gTilesetTiles_Route29Hgss[] = INCGFX_U32("data/tilesets/secondary/route29_hgss/tiles.png", ".4bpp.fastSmol");
+const u16 gTilesetPalettes_Route29Hgss[][16] = {
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/00.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/01.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/02.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/03.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/04.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/05.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/06.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/07.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/08.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/09.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/10.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/11.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/12.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/13.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/14.pal", ".gbapal"),
+INCGFX_U16("data/tilesets/secondary/route29_hgss/palettes/15.pal", ".gbapal"),
+>>>>>>> origin/claude/route29-hgss-decoded
 };

@@ -1610,6 +1610,7 @@ const struct Tileset gTileset_SinnohCenter2FPrimary = { .isCompressed = TRUE, .i
 const struct Tileset gTileset_SinnohCenter2F = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_SinnohCenter2F, .palettes = gTilesetPalettes_SinnohCenter2F, .metatiles = gMetatiles_SinnohCenter2F, .metatileAttributes = gMetatileAttributes_SinnohCenter2F, .callback = NULL };
 const struct Tileset gTileset_JohtoGatePrimary = { .isCompressed = TRUE, .isSecondary = FALSE, .tiles = gTilesetTiles_JohtoGatePrimary, .palettes = gTilesetPalettes_JohtoGatePrimary, .metatiles = gMetatiles_JohtoGatePrimary, .metatileAttributes = gMetatileAttributes_JohtoGatePrimary, .callback = NULL };
 const struct Tileset gTileset_JohtoGate = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_JohtoGate, .palettes = gTilesetPalettes_JohtoGate, .metatiles = gMetatiles_JohtoGate, .metatileAttributes = gMetatileAttributes_JohtoGate, .callback = NULL };
+const struct Tileset gTileset_Route29Hgss = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_Route29Hgss, .palettes = gTilesetPalettes_Route29Hgss, .metatiles = gMetatiles_Route29Hgss, .metatileAttributes = gMetatileAttributes_Route29Hgss, .callback = NULL };
 // End Claude routes
 
 // Violet City and Route 36 (codex/johto-editor-consolidation)

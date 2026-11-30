@@ -515,3 +515,5 @@ const u16 gMetatiles_JohtoGatePrimary[] = INCBIN_U16("data/tilesets/primary/joht
 const u16 gMetatileAttributes_JohtoGatePrimary[] = INCBIN_U16("data/tilesets/primary/johto_gate/metatile_attributes.bin");
 const u16 gMetatiles_JohtoGate[] = INCBIN_U16("data/tilesets/secondary/johto_gate/metatiles.bin");
 const u16 gMetatileAttributes_JohtoGate[] = INCBIN_U16("data/tilesets/secondary/johto_gate/metatile_attributes.bin");
+const u16 gMetatiles_Route29Hgss[] = INCBIN_U16("data/tilesets/secondary/route29_hgss/metatiles.bin");
+const u16 gMetatileAttributes_Route29Hgss[] = INCBIN_U16("data/tilesets/secondary/route29_hgss/metatile_attributes.bin");
