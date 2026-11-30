@@ -761,3 +761,14 @@ const u16 gMetatileAttributes_DragonsDenPrimary[] = INCBIN_U16("data/tilesets/pr
 // Dragon's Den (secondary)
 const u16 gMetatiles_DragonsDen[] = INCBIN_U16("data/tilesets/secondary/dragons_den/metatiles.bin");
 const u16 gMetatileAttributes_DragonsDen[] = INCBIN_U16("data/tilesets/secondary/dragons_den/metatile_attributes.bin");
+// Cianwood City
+const u16 gMetatiles_CianwoodCity[] = INCBIN_U16("data/tilesets/secondary/cianwood_city/metatiles.bin");
+const u16 gMetatileAttributes_CianwoodCity[] = INCBIN_U16("data/tilesets/secondary/cianwood_city/metatile_attributes.bin");
+
+// Olivine City
+const u16 gMetatiles_OlivinePrimary[] = INCBIN_U16("data/tilesets/primary/olivine/metatiles.bin");
+const u16 gMetatileAttributes_OlivinePrimary[] = INCBIN_U16("data/tilesets/primary/olivine/metatile_attributes.bin");
+
+// Olivine City
+const u16 gMetatiles_OlivineCity[] = INCBIN_U16("data/tilesets/secondary/olivine_city/metatiles.bin");
+const u16 gMetatileAttributes_OlivineCity[] = INCBIN_U16("data/tilesets/secondary/olivine_city/metatile_attributes.bin");
