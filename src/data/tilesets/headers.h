@@ -1748,3 +1748,8 @@ const struct Tileset gTileset_GoldenrodCity12Primary = { .isCompressed = TRUE, .
 
 // Goldenrod native exterior
 const struct Tileset gTileset_GoldenrodCity12 = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_GoldenrodCity12, .palettes = gTilesetPalettes_GoldenrodCity12, .metatiles = gMetatiles_GoldenrodCity12, .metatileAttributes = gMetatileAttributes_GoldenrodCity12, .callback = NULL };
+// Slowpoke Well (primary)
+const struct Tileset gTileset_SlowpokeWellPrimary = { .isCompressed = TRUE, .isSecondary = FALSE, .tiles = gTilesetTiles_SlowpokeWellPrimary, .palettes = gTilesetPalettes_SlowpokeWellPrimary, .metatiles = gMetatiles_SlowpokeWellPrimary, .metatileAttributes = gMetatileAttributes_SlowpokeWellPrimary, .callback = NULL };
+
+// Slowpoke Well (secondary)
+const struct Tileset gTileset_SlowpokeWell = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_SlowpokeWell, .palettes = gTilesetPalettes_SlowpokeWell, .metatiles = gMetatiles_SlowpokeWell, .metatileAttributes = gMetatileAttributes_SlowpokeWell, .callback = NULL };

@@ -682,3 +682,10 @@ const u16 gMetatileAttributes_GoldenrodCity12Primary[] = INCBIN_U16("data/tilese
 // Goldenrod native exterior
 const u16 gMetatiles_GoldenrodCity12[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity12/metatiles.bin");
 const u16 gMetatileAttributes_GoldenrodCity12[] = INCBIN_U16("data/tilesets/secondary/goldenrodcity12/metatile_attributes.bin");
+// Slowpoke Well (primary)
+const u16 gMetatiles_SlowpokeWellPrimary[] = INCBIN_U16("data/tilesets/primary/slowpoke_well/metatiles.bin");
+const u16 gMetatileAttributes_SlowpokeWellPrimary[] = INCBIN_U16("data/tilesets/primary/slowpoke_well/metatile_attributes.bin");
+
+// Slowpoke Well (secondary)
+const u16 gMetatiles_SlowpokeWell[] = INCBIN_U16("data/tilesets/secondary/slowpoke_well/metatiles.bin");
+const u16 gMetatileAttributes_SlowpokeWell[] = INCBIN_U16("data/tilesets/secondary/slowpoke_well/metatile_attributes.bin");
