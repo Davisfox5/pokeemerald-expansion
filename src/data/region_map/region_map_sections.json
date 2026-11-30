@@ -1810,6 +1810,14 @@
       "y": 6,
       "width": 1,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_GOLDENROD_CITY",
+      "name": "GOLDENROD CITY",
+      "x": 1,
+      "y": 6,
+      "width": 2,
+      "height": 2
     }
   ]
 }
