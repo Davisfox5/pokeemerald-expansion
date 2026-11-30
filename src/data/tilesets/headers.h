@@ -1753,3 +1753,56 @@ const struct Tileset gTileset_SlowpokeWellPrimary = { .isCompressed = TRUE, .isS
 
 // Slowpoke Well (secondary)
 const struct Tileset gTileset_SlowpokeWell = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_SlowpokeWell, .palettes = gTilesetPalettes_SlowpokeWell, .metatiles = gMetatiles_SlowpokeWell, .metatileAttributes = gMetatileAttributes_SlowpokeWell, .callback = NULL };
+// Blackthorn City
+const struct Tileset gTileset_BlackthornCity = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_BlackthornCity, .palettes = gTilesetPalettes_BlackthornCity, .metatiles = gMetatiles_BlackthornCity, .metatileAttributes = gMetatileAttributes_BlackthornCity, .callback = NULL };
+
+// Route 45 (secondary)
+const struct Tileset gTileset_Route45 = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_Route45, .palettes = gTilesetPalettes_Route45, .metatiles = gMetatiles_Route45, .metatileAttributes = gMetatileAttributes_Route45, .callback = NULL };
+
+// Route 46 (secondary)
+const struct Tileset gTileset_Route46 = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_Route46, .palettes = gTilesetPalettes_Route46, .metatiles = gMetatiles_Route46, .metatileAttributes = gMetatileAttributes_Route46, .callback = NULL };
+
+// Dark Cave (primary)
+const struct Tileset gTileset_DarkCavePrimary = { .isCompressed = TRUE, .isSecondary = FALSE, .tiles = gTilesetTiles_DarkCavePrimary, .palettes = gTilesetPalettes_DarkCavePrimary, .metatiles = gMetatiles_DarkCavePrimary, .metatileAttributes = gMetatileAttributes_DarkCavePrimary, .callback = NULL };
+
+// Dark Cave (secondary)
+const struct Tileset gTileset_DarkCave = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_DarkCave, .palettes = gTilesetPalettes_DarkCave, .metatiles = gMetatiles_DarkCave, .metatileAttributes = gMetatileAttributes_DarkCave, .callback = NULL };
+
+// Mahogany Town (primary)
+const struct Tileset gTileset_MahoganyPrimary = { .isCompressed = TRUE, .isSecondary = FALSE, .tiles = gTilesetTiles_MahoganyPrimary, .palettes = gTilesetPalettes_MahoganyPrimary, .metatiles = gMetatiles_MahoganyPrimary, .metatileAttributes = gMetatileAttributes_MahoganyPrimary, .callback = NULL };
+
+// Mahogany Town (secondary)
+const struct Tileset gTileset_MahoganyTown = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_MahoganyTown, .palettes = gTilesetPalettes_MahoganyTown, .metatiles = gMetatiles_MahoganyTown, .metatileAttributes = gMetatileAttributes_MahoganyTown, .callback = NULL };
+
+// Route 43 (primary)
+const struct Tileset gTileset_Route43Primary = { .isCompressed = TRUE, .isSecondary = FALSE, .tiles = gTilesetTiles_Route43Primary, .palettes = gTilesetPalettes_Route43Primary, .metatiles = gMetatiles_Route43Primary, .metatileAttributes = gMetatileAttributes_Route43Primary, .callback = NULL };
+
+// Route 43 (secondary)
+const struct Tileset gTileset_Route43 = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_Route43, .palettes = gTilesetPalettes_Route43, .metatiles = gMetatiles_Route43, .metatileAttributes = gMetatileAttributes_Route43, .callback = NULL };
+
+// Lake of Rage (secondary)
+const struct Tileset gTileset_LakeOfRage = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_LakeOfRage, .palettes = gTilesetPalettes_LakeOfRage, .metatiles = gMetatiles_LakeOfRage, .metatileAttributes = gMetatileAttributes_LakeOfRage, .callback = NULL };
+
+// Route 44 (secondary)
+const struct Tileset gTileset_Route44 = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_Route44, .palettes = gTilesetPalettes_Route44, .metatiles = gMetatiles_Route44, .metatileAttributes = gMetatileAttributes_Route44, .callback = NULL };
+
+// Route 42 (secondary)
+const struct Tileset gTileset_Route42 = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_Route42, .palettes = gTilesetPalettes_Route42, .metatiles = gMetatiles_Route42, .metatileAttributes = gMetatileAttributes_Route42, .callback = NULL };
+
+// Ice Path (primary)
+const struct Tileset gTileset_IcePathPrimary = { .isCompressed = TRUE, .isSecondary = FALSE, .tiles = gTilesetTiles_IcePathPrimary, .palettes = gTilesetPalettes_IcePathPrimary, .metatiles = gMetatiles_IcePathPrimary, .metatileAttributes = gMetatileAttributes_IcePathPrimary, .callback = NULL };
+
+// Ice Path (secondary)
+const struct Tileset gTileset_IcePath = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_IcePath, .palettes = gTilesetPalettes_IcePath, .metatiles = gMetatiles_IcePath, .metatileAttributes = gMetatileAttributes_IcePath, .callback = NULL };
+
+// Mt. Mortar (primary)
+const struct Tileset gTileset_MtMortarPrimary = { .isCompressed = TRUE, .isSecondary = FALSE, .tiles = gTilesetTiles_MtMortarPrimary, .palettes = gTilesetPalettes_MtMortarPrimary, .metatiles = gMetatiles_MtMortarPrimary, .metatileAttributes = gMetatileAttributes_MtMortarPrimary, .callback = InitTilesetAnim_MtMortar };
+
+// Mt. Mortar (secondary)
+const struct Tileset gTileset_MtMortar = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_MtMortar, .palettes = gTilesetPalettes_MtMortar, .metatiles = gMetatiles_MtMortar, .metatileAttributes = gMetatileAttributes_MtMortar, .callback = NULL };
+
+// Dragon's Den (primary)
+const struct Tileset gTileset_DragonsDenPrimary = { .isCompressed = TRUE, .isSecondary = FALSE, .tiles = gTilesetTiles_DragonsDenPrimary, .palettes = gTilesetPalettes_DragonsDenPrimary, .metatiles = gMetatiles_DragonsDenPrimary, .metatileAttributes = gMetatileAttributes_DragonsDenPrimary, .callback = NULL };
+
+// Dragon's Den (secondary)
+const struct Tileset gTileset_DragonsDen = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_DragonsDen, .palettes = gTilesetPalettes_DragonsDen, .metatiles = gMetatiles_DragonsDen, .metatileAttributes = gMetatileAttributes_DragonsDen, .callback = NULL };

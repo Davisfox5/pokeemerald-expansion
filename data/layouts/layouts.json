@@ -10098,6 +10098,248 @@
       "border_filepath": "data/layouts/SlowpokeWell_B2F/border.bin",
       "blockdata_filepath": "data/layouts/SlowpokeWell_B2F/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BLACKTHORN_CITY",
+      "name": "BlackthornCity_Layout",
+      "width": 64,
+      "height": 64,
+      "primary_tileset": "gTileset_CherrygrovePrimary",
+      "secondary_tileset": "gTileset_BlackthornCity",
+      "border_filepath": "data/layouts/BlackthornCity/border.bin",
+      "blockdata_filepath": "data/layouts/BlackthornCity/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE45",
+      "name": "Route45_Layout",
+      "width": 32,
+      "height": 160,
+      "primary_tileset": "gTileset_CherrygrovePrimary",
+      "secondary_tileset": "gTileset_Route45",
+      "border_filepath": "data/layouts/Route45/border.bin",
+      "blockdata_filepath": "data/layouts/Route45/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE46",
+      "name": "Route46_Layout",
+      "width": 32,
+      "height": 70,
+      "primary_tileset": "gTileset_CherrygrovePrimary",
+      "secondary_tileset": "gTileset_Route46",
+      "border_filepath": "data/layouts/Route46/border.bin",
+      "blockdata_filepath": "data/layouts/Route46/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DARK_CAVE_ROUTE45_SIDE",
+      "name": "DarkCaveRoute45Side_Layout",
+      "width": 64,
+      "height": 64,
+      "primary_tileset": "gTileset_DarkCavePrimary",
+      "secondary_tileset": "gTileset_DarkCave",
+      "border_filepath": "data/layouts/DarkCaveRoute45Side/border.bin",
+      "blockdata_filepath": "data/layouts/DarkCaveRoute45Side/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DARK_CAVE_ROUTE31_SIDE",
+      "name": "DarkCaveRoute31Side_Layout",
+      "width": 64,
+      "height": 64,
+      "primary_tileset": "gTileset_DarkCavePrimary",
+      "secondary_tileset": "gTileset_DarkCave",
+      "border_filepath": "data/layouts/DarkCaveRoute31Side/border.bin",
+      "blockdata_filepath": "data/layouts/DarkCaveRoute31Side/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DARK_CAVE_GROTTO",
+      "name": "DarkCaveGrotto_Layout",
+      "width": 40,
+      "height": 30,
+      "primary_tileset": "gTileset_DarkCavePrimary",
+      "secondary_tileset": "gTileset_DarkCave",
+      "border_filepath": "data/layouts/DarkCaveGrotto/border.bin",
+      "blockdata_filepath": "data/layouts/DarkCaveGrotto/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DARK_CAVE_UNDERWATER",
+      "name": "DarkCaveUnderwater_Layout",
+      "width": 64,
+      "height": 64,
+      "primary_tileset": "gTileset_DarkCavePrimary",
+      "secondary_tileset": "gTileset_DarkCave",
+      "border_filepath": "data/layouts/DarkCaveUnderwater/border.bin",
+      "blockdata_filepath": "data/layouts/DarkCaveUnderwater/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MAHOGANY_TOWN",
+      "name": "MahoganyTown_Layout",
+      "width": 32,
+      "height": 32,
+      "primary_tileset": "gTileset_MahoganyPrimary",
+      "secondary_tileset": "gTileset_MahoganyTown",
+      "border_filepath": "data/layouts/MahoganyTown/border.bin",
+      "blockdata_filepath": "data/layouts/MahoganyTown/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE43",
+      "name": "Route43_Layout",
+      "width": 32,
+      "height": 64,
+      "primary_tileset": "gTileset_Route43Primary",
+      "secondary_tileset": "gTileset_Route43",
+      "border_filepath": "data/layouts/Route43/border.bin",
+      "blockdata_filepath": "data/layouts/Route43/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_LAKE_OF_RAGE",
+      "name": "LakeOfRage_Layout",
+      "width": 96,
+      "height": 64,
+      "primary_tileset": "gTileset_Route43Primary",
+      "secondary_tileset": "gTileset_LakeOfRage",
+      "border_filepath": "data/layouts/LakeOfRage/border.bin",
+      "blockdata_filepath": "data/layouts/LakeOfRage/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE44",
+      "name": "Route44_Layout",
+      "width": 96,
+      "height": 32,
+      "primary_tileset": "gTileset_MahoganyPrimary",
+      "secondary_tileset": "gTileset_Route44",
+      "border_filepath": "data/layouts/Route44/border.bin",
+      "blockdata_filepath": "data/layouts/Route44/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE42",
+      "name": "Route42_Layout",
+      "width": 96,
+      "height": 32,
+      "primary_tileset": "gTileset_MahoganyPrimary",
+      "secondary_tileset": "gTileset_Route42",
+      "border_filepath": "data/layouts/Route42/border.bin",
+      "blockdata_filepath": "data/layouts/Route42/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ICE_PATH_1F",
+      "name": "IcePath_1F_Layout",
+      "width": 64,
+      "height": 64,
+      "primary_tileset": "gTileset_IcePathPrimary",
+      "secondary_tileset": "gTileset_IcePath",
+      "border_filepath": "data/layouts/IcePath_1F/border.bin",
+      "blockdata_filepath": "data/layouts/IcePath_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ICE_PATH_B1F",
+      "name": "IcePath_B1F_Layout",
+      "width": 32,
+      "height": 64,
+      "primary_tileset": "gTileset_IcePathPrimary",
+      "secondary_tileset": "gTileset_IcePath",
+      "border_filepath": "data/layouts/IcePath_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/IcePath_B1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ICE_PATH_B2F",
+      "name": "IcePath_B2F_Layout",
+      "width": 64,
+      "height": 32,
+      "primary_tileset": "gTileset_IcePathPrimary",
+      "secondary_tileset": "gTileset_IcePath",
+      "border_filepath": "data/layouts/IcePath_B2F/border.bin",
+      "blockdata_filepath": "data/layouts/IcePath_B2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ICE_PATH_B3F",
+      "name": "IcePath_B3F_Layout",
+      "width": 32,
+      "height": 32,
+      "primary_tileset": "gTileset_IcePathPrimary",
+      "secondary_tileset": "gTileset_IcePath",
+      "border_filepath": "data/layouts/IcePath_B3F/border.bin",
+      "blockdata_filepath": "data/layouts/IcePath_B3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_MORTAR_1F_ENTRANCE",
+      "name": "MtMortar_1F_Entrance_Layout",
+      "width": 96,
+      "height": 64,
+      "primary_tileset": "gTileset_MtMortarPrimary",
+      "secondary_tileset": "gTileset_MtMortar",
+      "border_filepath": "data/layouts/MtMortar_1F_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/MtMortar_1F_Entrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_MORTAR_1F_BACK",
+      "name": "MtMortar_1F_Back_Layout",
+      "width": 75,
+      "height": 88,
+      "primary_tileset": "gTileset_MtMortarPrimary",
+      "secondary_tileset": "gTileset_MtMortar",
+      "border_filepath": "data/layouts/MtMortar_1F_Back/border.bin",
+      "blockdata_filepath": "data/layouts/MtMortar_1F_Back/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_MORTAR_2F",
+      "name": "MtMortar_2F_Layout",
+      "width": 64,
+      "height": 64,
+      "primary_tileset": "gTileset_MtMortarPrimary",
+      "secondary_tileset": "gTileset_MtMortar",
+      "border_filepath": "data/layouts/MtMortar_2F/border.bin",
+      "blockdata_filepath": "data/layouts/MtMortar_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_MORTAR_B1F",
+      "name": "MtMortar_B1F_Layout",
+      "width": 64,
+      "height": 96,
+      "primary_tileset": "gTileset_MtMortarPrimary",
+      "secondary_tileset": "gTileset_MtMortar",
+      "border_filepath": "data/layouts/MtMortar_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/MtMortar_B1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DRAGONS_DEN_ENTRANCE",
+      "name": "DragonsDen_Entrance_Layout",
+      "width": 32,
+      "height": 32,
+      "primary_tileset": "gTileset_DragonsDenPrimary",
+      "secondary_tileset": "gTileset_DragonsDen",
+      "border_filepath": "data/layouts/DragonsDen_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/DragonsDen_Entrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_DRAGONS_DEN",
+      "name": "DragonsDen_Layout",
+      "width": 64,
+      "height": 64,
+      "primary_tileset": "gTileset_DragonsDenPrimary",
+      "secondary_tileset": "gTileset_DragonsDen",
+      "border_filepath": "data/layouts/DragonsDen/border.bin",
+      "blockdata_filepath": "data/layouts/DragonsDen/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

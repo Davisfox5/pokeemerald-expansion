@@ -1922,3 +1922,59 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 .include "data/maps/SlowpokeWell_B1F/scripts.inc"
 
 .include "data/maps/SlowpokeWell_B2F/scripts.inc"
+.include "data/maps/BlackthornCity/scripts.inc"
+
+.include "data/maps/BlackthornPokemonCenter/scripts.inc"
+
+.include "data/maps/BlackthornCenterUpstairs/scripts.inc"
+
+.include "data/maps/BlackthornMart/scripts.inc"
+
+.include "data/maps/Route45/scripts.inc"
+
+.include "data/maps/Route46/scripts.inc"
+
+.include "data/maps/DarkCaveRoute45Side/scripts.inc"
+
+.include "data/maps/DarkCaveRoute31Side/scripts.inc"
+
+.include "data/maps/DarkCaveGrotto/scripts.inc"
+
+.include "data/maps/DarkCaveUnderwater/scripts.inc"
+.include "data/maps/MahoganyTown/scripts.inc"
+
+.include "data/maps/MahoganyPokemonCenter/scripts.inc"
+
+.include "data/maps/MahoganyCenterUpstairs/scripts.inc"
+
+.include "data/maps/Route43/scripts.inc"
+
+.include "data/maps/Route43Gatehouse/scripts.inc"
+
+.include "data/maps/Route43MahoganyGatehouse/scripts.inc"
+
+.include "data/maps/LakeOfRage/scripts.inc"
+
+.include "data/maps/Route44/scripts.inc"
+
+.include "data/maps/Route42/scripts.inc"
+
+.include "data/maps/IcePath_1F/scripts.inc"
+
+.include "data/maps/IcePath_B1F/scripts.inc"
+
+.include "data/maps/IcePath_B2F/scripts.inc"
+
+.include "data/maps/IcePath_B3F/scripts.inc"
+
+.include "data/maps/MtMortar_1F_Entrance/scripts.inc"
+
+.include "data/maps/MtMortar_1F_Back/scripts.inc"
+
+.include "data/maps/MtMortar_2F/scripts.inc"
+
+.include "data/maps/MtMortar_B1F/scripts.inc"
+
+.include "data/maps/DragonsDen_Entrance/scripts.inc"
+
+.include "data/maps/DragonsDen/scripts.inc"
