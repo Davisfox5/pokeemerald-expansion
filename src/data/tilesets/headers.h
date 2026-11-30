@@ -1570,6 +1570,8 @@ const struct Tileset gTileset_CherrygroveTownPrimary = { .isCompressed = TRUE, .
 const struct Tileset gTileset_Cherrygrove = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_Cherrygrove, .palettes = gTilesetPalettes_Cherrygrove, .metatiles = gMetatiles_Cherrygrove, .metatileAttributes = gMetatileAttributes_Cherrygrove, .callback = NULL };
 const struct Tileset gTileset_CherrygrovePreview = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_CherrygrovePreview, .palettes = gTilesetPalettes_CherrygrovePreview, .metatiles = gMetatiles_CherrygrovePreview, .metatileAttributes = gMetatileAttributes_CherrygrovePreview, .callback = NULL };
 
+const struct Tileset gTileset_HiddenGrotto = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_HiddenGrotto, .palettes = gTilesetPalettes_HiddenGrotto, .metatiles = gMetatiles_HiddenGrotto, .metatileAttributes = gMetatileAttributes_HiddenGrotto, .callback = NULL };
+
 const struct Tileset gTileset_SandgemPrimary = { .isCompressed = TRUE, .isSecondary = FALSE, .tiles = gTilesetTiles_SandgemPrimary, .palettes = gTilesetPalettes_SandgemPrimary, .metatiles = gMetatiles_SandgemPrimary, .metatileAttributes = gMetatileAttributes_SandgemPrimary, .callback = InitTilesetAnim_General };
 
 const struct Tileset gTileset_Sandgem = { .isCompressed = TRUE, .isSecondary = TRUE, .tiles = gTilesetTiles_Sandgem, .palettes = gTilesetPalettes_Sandgem, .metatiles = gMetatiles_Sandgem, .metatileAttributes = gMetatileAttributes_Sandgem, .callback = NULL };

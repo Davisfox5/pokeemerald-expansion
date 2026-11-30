@@ -80,7 +80,8 @@
     "gMapGroup_ProofKanto",
     "gMapGroup_ProofSinnoh",
     "gMapGroup_ProofUnova",
-    "gMapGroup_Cherrygrove"
+    "gMapGroup_Cherrygrove",
+    "gMapGroup_HiddenGrotto"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -1310,5 +1311,11 @@
     "OlivinePokemonCenter",
     "OlivineCenterUpstairs",
     "OlivineMart"
+  ],
+  "gMapGroup_HiddenGrotto": [
+    "HiddenGrotto",
+    "HiddenGrottoBlossom",
+    "HiddenGrottoWinding",
+    "HiddenGrottoTestWoods"
   ]
 }

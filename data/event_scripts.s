@@ -40,6 +40,7 @@
 #include "constants/item.h"
 #include "constants/items.h"
 #include "constants/heal_locations.h"
+#include "constants/hidden_grotto.h"
 #include "constants/layouts.h"
 #include "constants/lilycove_lady.h"
 #include "constants/map_scripts.h"
@@ -1737,6 +1738,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/dexnav.inc"
 	.include "data/scripts/battle_frontier.inc"
 	.include "data/scripts/apricorn_tree.inc"
+	.include "data/scripts/hidden_grotto.inc"
 	.include "data/scripts/wild_encounter.inc"
 
 .include "data/maps/MapProofHoenn/scripts.inc"
@@ -1991,3 +1993,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 .include "data/maps/OlivineCenterUpstairs/scripts.inc"
 
 .include "data/maps/OlivineMart/scripts.inc"
+.include "data/maps/HiddenGrotto/scripts.inc"
+.include "data/maps/HiddenGrottoBlossom/scripts.inc"
+.include "data/maps/HiddenGrottoWinding/scripts.inc"
+.include "data/maps/HiddenGrottoTestWoods/scripts.inc"
